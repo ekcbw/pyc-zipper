@@ -50,7 +50,7 @@ def main():
     # 处理参数
     if args.version:
         print(f"""pyc-zipper {__version__} on {sys.implementation.name} \
-{sys.winver} (pyc file: {sys.implementation.cache_tag})""")
+{sys.version.split()[0]} (pyc file: {sys.implementation.cache_tag})""")
         sys.exit()
     if not args.filenames:
         parser.print_usage()

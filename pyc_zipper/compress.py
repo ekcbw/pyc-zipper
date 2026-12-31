@@ -8,7 +8,7 @@ def compress_code(code,comp_module=None):
         print(f"Compressing code using {comp_module.__name__}")
         c=Code(compile(f"""
 import {comp_module.__name__},marshal
-exec(marshal.loads(zlib.decompress(b'')))""","","exec"))
+exec(marshal.loads({comp_module.__name__}.decompress(b'')))""","","exec"))
         #也可换成bz2,lzma等其他压缩模块
         data=comp_module.compress(marshal.dumps(code._code))
         for i in range(len(c.co_consts)):

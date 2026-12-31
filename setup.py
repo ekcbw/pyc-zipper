@@ -51,5 +51,5 @@ setup(
             'pyc-zipper=pyc_zipper.__main__:main_scripts',
         ],
     },
-    install_requires=["pyobject"],
+    install_requires=["pyobject>=1.3.6"],
 )
